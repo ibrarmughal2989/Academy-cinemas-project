@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Yesteryear&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+:root{
+    --main-fonts:"Passion One", sans-serif;
+    --main-color:rgb(126,133,130);
+    --main-color-accent:rgb(237,192,3);
+    --main-color-transparent:rgb(126,133,130,0.8);
+    --secondary-color:rgb(128,0,0,0.9);
+    --accent-color:rgb(36,36,36);
+    --accent-text-color:rgb(255,255,255);
+    --secondary-font-family:"Yesteryear", cursive;
+}
+
+body{
+    background-image: url("../images/theater-curtains.jpg");
+    background-size: 100%;
+    object-fit: cover;
+    font-family: var(--main-fonts);
+    /* background-attachment: fixed; */
+    background-repeat: no-repeat;
+    background-size: 100% 120%;
+    
+}
+
+.navbar{
+    background-color: var(--secondary-color);
+    height: 100px;
+}
+.navbar-brand{
+    font-size: 45px;
+    color: var(--main-color-accent);
+}
+
+.nav-link{
+    font-size: 35px;
+    color: var(--main-color-accent);
+}
+
+header{
+    padding: 30px 20px;
+}
+
+/* Now Playing Start From Here */
+.now-playing{
+    font-weight: 300;
+}
+.now-playing section {
+    margin: auto;
+    text-align: center;
+}
+.now-playing h1{
+    font-family: var(--main-fonts);
+    color: var(--main-color-accent);
+    text-align: center;
+    /* font-weight: 5; */
+    font-size: 3.3rem;
+    padding: 20px 0;
+}
+.now-playing p{
+    font-weight: 300;
+}
+
+.now-playing-content{
+    border: 5px solid var(--main-color);
+    background-color: rgb(255,255,255,0.9);
+    padding: 20px;
+}
+.now-playing-content h3{
+    font-size: 50px;
+    font-family: var(--main-fonts);
+}
+
+.now-playing-content span{
+    font-weight: bold;
+}
+
+.btn{
+    background-color: var(--main-color);
+    border-radius: 20px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    color: var(--accent-color);
+    font-family: var(--main-fonts);
+}
+.btn:hover{
+   background-color: var(--main-color);;
+   color: white;
+}
+
+.now-playing h4{
+    font-family: var(--secondary-font-family);
+}
+
+/* Tickets */
+
+.tickets {
+    margin-top: 20px;
+    padding: 30px 0;
+}
+
+.tickets h1{
+    font-family: var(--main-fonts);
+    color: var(--main-color-accent);
+    text-align: center;
+    font-size: 4rem;
+}
+.tickets .ticket-card{
+    border: 5px solid var(--main-color);
+    border-radius: 5px;
+    padding: 40px;
+    background-color: white;
+    
+}
+.tickets .ticket-card .form-select{
+    padding: 5px;
+    border: 3px solid var(--main-color);
+    font-family: var(--main-fonts);
+    font-size: 20px;
+}
+.tickets .ticket-card h5{
+    font-size: 2rem;
+    text-align: center;
+}
+.ticket-card input:focus{
+    outline-color: red;
+}
+.tickets .buy-btn-box{
+    text-align: center;
+}
+.tickets .buy-btn{
+    background-color: var(--main-color-accent);
+    padding: 20px;
+    border-radius: 40px;
+    color: var(--accent-color);
+    margin-top: 20px;
+    width: 150px;
+    font-size: 1.3rem;
+}
+
+.buy-btn:hover{
+    color: white;
+}
+
+/* Contact Start From Here */
+.contact-box{
+    margin-top: 30px;
+}
+.contact-box h1{
+    color: var(--main-color-accent);
+    font-family: var(--main-fonts);
+    font-size: 3rem;
+    text-align: center;
+}
+
+.contact-box form{
+    margin: auto;
+}
+
+.contact-box .form-btn{
+    background-color: var(--main-color-accent);
+    padding: 20px;
+    border-radius: 40px;
+    width: 150px;
+    margin: auto;
+    margin-top: 20px;
+    font-size: 25px;
+}
+
+/* footer Start From Here  */
+
+footer{
+    color: var(--accent-text-color);
+    margin-top: 50px;
+    font-size: 1.8rem;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 40px 20px 10px 20px;
+    border-top: 5px solid var(--main-color);
+    text-align: center;
+}
+footer .btn{
+    color: var(--accent-text-color);
+}
+footer img {
+    width: 50%;
+}
+footer a{
+    text-decoration: none;
+    color: var(--accent-text-color);
+}
+footer a:hover{
+    color: var(--main-color-transparent);
+}
